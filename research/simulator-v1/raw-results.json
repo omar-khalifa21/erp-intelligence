@@ -1,0 +1,177 @@
+{
+  "results": [
+    {
+      "error": null,
+      "name": "long_partition",
+      "observations": {
+        "accepted_events": 82,
+        "converged": true,
+        "offline_business_commands": 42
+      },
+      "passed": true,
+      "seed": 0
+    },
+    {
+      "error": null,
+      "name": "lost_ack_duplicate",
+      "observations": {
+        "delivery_attempts": 2,
+        "duplicate_safe": true,
+        "logical_events": 1
+      },
+      "passed": true,
+      "seed": 0
+    },
+    {
+      "error": null,
+      "name": "reordered_delivery",
+      "observations": {
+        "converged": true,
+        "projected_requests": 3,
+        "reorder_rejections": 2
+      },
+      "passed": true,
+      "seed": 0
+    },
+    {
+      "error": null,
+      "name": "crash_and_restart",
+      "observations": {
+        "restart_converged": true,
+        "rolled_back_partial_commit": true,
+        "simulated_crash": true
+      },
+      "passed": true,
+      "seed": 0
+    },
+    {
+      "error": null,
+      "name": "clock_skew",
+      "observations": {
+        "clock_skew_days": 60,
+        "sequence_order_preserved": true
+      },
+      "passed": true,
+      "seed": 0
+    },
+    {
+      "error": null,
+      "name": "schema_mismatch",
+      "observations": {
+        "accepted_events": 0,
+        "rejected_visible": true
+      },
+      "passed": true,
+      "seed": 0
+    },
+    {
+      "error": null,
+      "name": "transfer_and_adjustment",
+      "observations": {
+        "movements": 5,
+        "silent_merges": 0,
+        "visible_conflicts": 1
+      },
+      "passed": true,
+      "seed": 0
+    },
+    {
+      "error": null,
+      "name": "seeded_random_11",
+      "observations": {
+        "accepted_events": 32,
+        "commands": 20,
+        "converged": true,
+        "projected_requests": 8
+      },
+      "passed": true,
+      "seed": 11
+    },
+    {
+      "error": null,
+      "name": "seeded_random_23",
+      "observations": {
+        "accepted_events": 36,
+        "commands": 20,
+        "converged": true,
+        "projected_requests": 4
+      },
+      "passed": true,
+      "seed": 23
+    },
+    {
+      "error": null,
+      "name": "seeded_random_37",
+      "observations": {
+        "accepted_events": 31,
+        "commands": 20,
+        "converged": true,
+        "projected_requests": 9
+      },
+      "passed": true,
+      "seed": 37
+    },
+    {
+      "error": null,
+      "name": "seeded_random_51",
+      "observations": {
+        "accepted_events": 32,
+        "commands": 20,
+        "converged": true,
+        "projected_requests": 8
+      },
+      "passed": true,
+      "seed": 51
+    },
+    {
+      "error": null,
+      "name": "seeded_random_73",
+      "observations": {
+        "accepted_events": 29,
+        "commands": 20,
+        "converged": true,
+        "projected_requests": 11
+      },
+      "passed": true,
+      "seed": 73
+    },
+    {
+      "error": null,
+      "name": "seeded_random_101",
+      "observations": {
+        "accepted_events": 36,
+        "commands": 20,
+        "converged": true,
+        "projected_requests": 4
+      },
+      "passed": true,
+      "seed": 101
+    },
+    {
+      "error": null,
+      "name": "seeded_random_131",
+      "observations": {
+        "accepted_events": 33,
+        "commands": 20,
+        "converged": true,
+        "projected_requests": 7
+      },
+      "passed": true,
+      "seed": 131
+    },
+    {
+      "error": null,
+      "name": "seeded_random_173",
+      "observations": {
+        "accepted_events": 34,
+        "commands": 20,
+        "converged": true,
+        "projected_requests": 6
+      },
+      "passed": true,
+      "seed": 173
+    }
+  ],
+  "schema_version": 1,
+  "scope": "synthetic-isolated-sqlite"
+}
